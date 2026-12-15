@@ -1,0 +1,8 @@
+fips,hh_size,income,set_aside_pct,placed_in_service_year,project_limit,limit_set_by,fy_table_limit,eligible,naive_table_says_eligible,flag,margin,case
+5603399999,4,63180.0,60,2022,64800.0,FY2025 regular,61560.0,True,False,WRONG_REJECT,1620.0,"Sheridan County WY, 2022 project"
+5603399999,4,61060.0,60,2026,61560.0,FY2026 regular,61560.0,True,True,OK,500.0,"Sheridan County WY, new FY26 project"
+1203399999,3,51660.0,60,2020,52980.0,FY2025 regular,50340.0,True,False,WRONG_REJECT,1320.0,"Escambia County FL (Pensacola), 2020 project"
+3611399999,2,39000.0,50,2021,40000.0,FY2025 regular,38000.0,True,False,WRONG_REJECT,1000.0,"Warren County NY (Glens Falls), 50% unit"
+4103399999,1,35400.0,60,2015,35640.0,FY2025 regular,35160.0,True,False,WRONG_REJECT,240.0,Josephine County OR (named by Oregon OHCS)
+0402399999,5,45270.0,60,2005,47400.0,FY2026 hera_special,43140.0,True,False,WRONG_REJECT,2130.0,"Santa Cruz County AZ, pre-2009 HERA project"
+0603799999,4,99460.0,60,2019,99960.0,FY2026 regular,99960.0,True,True,OK,500.0,"Los Angeles County CA, no decline"

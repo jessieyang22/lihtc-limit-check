@@ -1,0 +1,804 @@
+fips,stusps,county_town_name,area_name,hera_type,l50_4_fy25,l50_4_fy26,pct_change_4p,l60_4_gap_dollars,declined
+5603399999,WY,Sheridan County,"Sheridan County, WY",Special,54000.0,51300.0,-0.05,3240.0,True
+3114199999,NE,Platte County,"Platte County, NE",Special,50050.0,47550.0,-0.05,3000.0,True
+3611399999,NY,Warren County,"Glens Falls, NY MSA",Regular,50000.0,47500.0,-0.05,3000.0,True
+3611599999,NY,Washington County,"Glens Falls, NY MSA",Regular,50000.0,47500.0,-0.05,3000.0,True
+0402399999,AZ,Santa Cruz County,"Santa Cruz County, AZ",Special,35000.0,33250.0,-0.05,2100.0,True
+0913015350,CT,Clinton town,"Clinton town, CT Exception Area",Special,69100.0,65650.0,-0.0499,4140.0,True
+3115999999,NE,Seward County,"Seward County, NE HUD Metro FMR Area",Special,57100.0,54250.0,-0.0499,3420.0,True
+1203399999,FL,Escambia County,"Pensacola-Ferry Pass-Brent, FL MSA",Regular,49050.0,46600.0,-0.0499,2940.0,True
+1211399999,FL,Santa Rosa County,"Pensacola-Ferry Pass-Brent, FL MSA",Regular,49050.0,46600.0,-0.0499,2940.0,True
+2608399999,MI,Keweenaw County,"Keweenaw County, MI",Special,45050.0,42800.0,-0.0499,2700.0,True
+1800599999,IN,Bartholomew County,"Columbus, IN MSA",Special,51100.0,48550.0,-0.0499,3060.0,True
+0913057320,CT,Old Saybrook town,"Old Saybrook town, CT Exception Area",Special,69100.0,65650.0,-0.0499,4140.0,True
+4000999999,OK,Beckham County,"Beckham County, OK",Special,40100.0,38100.0,-0.0499,2400.0,True
+0913019130,CT,Deep River town,"Deep River town, CT Exception Area",Special,69100.0,65650.0,-0.0499,4140.0,True
+0913040710,CT,Killingworth town,"Killingworth town, CT Exception Area",Special,69100.0,65650.0,-0.0499,4140.0,True
+4820399999,TX,Harrison County,"Harrison County, TX HUD Metro FMR Area",Special,47050.0,44700.0,-0.0499,2820.0,True
+0913026270,CT,Essex town,"Essex town, CT Exception Area",Special,69100.0,65650.0,-0.0499,4140.0,True
+5115799999,VA,Rappahannock County,"Rappahannock County, VA HUD Metro FMR Area",Regular,54150.0,51450.0,-0.0499,3240.0,True
+0913081680,CT,Westbrook town,"Westbrook town, CT Exception Area",Special,69100.0,65650.0,-0.0499,4140.0,True
+2916999999,MO,Pulaski County,"Pulaski County, MO",Special,44100.0,41900.0,-0.0499,2640.0,True
+1903199999,IA,Cedar County,"Cedar County, IA",Special,52200.0,49600.0,-0.0498,3120.0,True
+2105599999,KY,Crittenden County,"Crittenden County, KY",Special,41150.0,39100.0,-0.0498,2460.0,True
+2210599999,LA,Tangipahoa Parish,"Hammond, LA MSA",Special,40200.0,38200.0,-0.0498,2400.0,True
+0503999999,AR,Dallas County,"Dallas County, AR",Regular,38150.0,36250.0,-0.0498,2280.0,True
+3501799999,NM,Grant County,"Grant County, NM",Regular,39150.0,37200.0,-0.0498,2340.0,True
+3716799999,NC,Stanly County,"Stanly County, NC",Special,44150.0,41950.0,-0.0498,2640.0,True
+3718999999,NC,Watauga County,"Watauga County, NC",Special,47150.0,44800.0,-0.0498,2820.0,True
+0401199999,AZ,Greenlee County,"Greenlee County, AZ",Special,44200.0,42000.0,-0.0498,2640.0,True
+4208999999,PA,Monroe County,"Monroe County, PA",Special,52200.0,49600.0,-0.0498,3120.0,True
+4816599999,TX,Gaines County,"Gaines County, TX",Special,48200.0,45800.0,-0.0498,2880.0,True
+5401799999,WV,Doddridge County,"Doddridge County, WV",Special,42200.0,40100.0,-0.0498,2520.0,True
+2400999999,MD,Calvert County,"Calvert County, MD HUD Metro FMR Area",Regular,79300.0,75350.0,-0.0498,4740.0,True
+1812399999,IN,Perry County,"Perry County, IN",Special,45250.0,43000.0,-0.0497,2700.0,True
+1813799999,IN,Ripley County,"Ripley County, IN",Special,48250.0,45850.0,-0.0497,2880.0,True
+2006999999,KS,Gray County,"Gray County, KS",Special,50300.0,47800.0,-0.0497,3000.0,True
+2011799999,KS,Marshall County,"Marshall County, KS",Special,45300.0,43050.0,-0.0497,2700.0,True
+0803399999,CO,Dolores County,"Dolores County, CO",Special,51350.0,48800.0,-0.0497,3060.0,True
+2502730945,MA,Hopedale town,"Eastern Worcester County, MA HUD Metro FMR Area",Regular,80500.0,76500.0,-0.0497,4800.0,True
+2502706015,MA,Blackstone town,"Eastern Worcester County, MA HUD Metro FMR Area",Regular,80500.0,76500.0,-0.0497,4800.0,True
+3006799999,MT,Park County,"Park County, MT",Regular,50300.0,47800.0,-0.0497,3000.0,True
+3900399999,OH,Allen County,"Lima, OH MSA",Special,46250.0,43950.0,-0.0497,2760.0,True
+2502705490,MA,Berlin town,"Eastern Worcester County, MA HUD Metro FMR Area",Regular,80500.0,76500.0,-0.0497,4800.0,True
+2913599999,MO,Moniteau County,"Moniteau County, MO HUD Metro FMR Area",Special,46250.0,43950.0,-0.0497,2760.0,True
+2808199999,MS,Lee County,"Lee County, MS",Special,41250.0,39200.0,-0.0497,2460.0,True
+2502771480,MA,Upton town,"Eastern Worcester County, MA HUD Metro FMR Area",Regular,80500.0,76500.0,-0.0497,4800.0,True
+5113399999,VA,Northumberland County,"Northumberland County, VA",Regular,45250.0,43000.0,-0.0497,2700.0,True
+2502741585,MA,Millville town,"Eastern Worcester County, MA HUD Metro FMR Area",Regular,80500.0,76500.0,-0.0497,4800.0,True
+2502741165,MA,Milford town,"Eastern Worcester County, MA HUD Metro FMR Area",Regular,80500.0,76500.0,-0.0497,4800.0,True
+2502740255,MA,Mendon town,"Eastern Worcester County, MA HUD Metro FMR Area",Regular,80500.0,76500.0,-0.0497,4800.0,True
+2502734165,MA,Lancaster town,"Eastern Worcester County, MA HUD Metro FMR Area",Regular,80500.0,76500.0,-0.0497,4800.0,True
+2502728950,MA,Harvard town,"Eastern Worcester County, MA HUD Metro FMR Area",Regular,80500.0,76500.0,-0.0497,4800.0,True
+2502706365,MA,Bolton town,"Eastern Worcester County, MA HUD Metro FMR Area",Regular,80500.0,76500.0,-0.0497,4800.0,True
+2502763165,MA,Southborough town,"Eastern Worcester County, MA HUD Metro FMR Area",Regular,80500.0,76500.0,-0.0497,4800.0,True
+0918042390,CT,Lebanon town,"Lebanon town, CT Exception Area",Special,70550.0,67050.0,-0.0496,4200.0,True
+4606199999,SD,Hanson County,"Hanson County, SD",Special,53400.0,50750.0,-0.0496,3180.0,True
+0918015910,CT,Colchester town,"Colchester town, CT Exception Area",Special,70550.0,67050.0,-0.0496,4200.0,True
+0919018850,CT,Darien town,"Darien town, CT Exception Area",Special,85750.0,81500.0,-0.0496,5100.0,True
+0919083500,CT,Westport town,"Westport town, CT Exception Area",Special,85750.0,81500.0,-0.0496,5100.0,True
+0919050580,CT,New Canaan town,"New Canaan town, CT Exception Area",Special,85750.0,81500.0,-0.0496,5100.0,True
+0919056060,CT,Norwalk town,"Norwalk town, CT Exception Area",Special,85750.0,81500.0,-0.0496,5100.0,True
+0919073070,CT,Stamford town,"Stamford town, CT Exception Area",Special,85750.0,81500.0,-0.0496,5100.0,True
+0919083430,CT,Weston town,"Weston town, CT Exception Area",Special,85750.0,81500.0,-0.0496,5100.0,True
+0919086370,CT,Wilton town,"Wilton town, CT Exception Area",Special,85750.0,81500.0,-0.0496,5100.0,True
+1715599999,IL,Putnam County,"Putnam County, IL",Special,50400.0,47900.0,-0.0496,3000.0,True
+0919033620,CT,Greenwich town,"Greenwich town, CT Exception Area",Special,85750.0,81500.0,-0.0496,5100.0,True
+3010999999,MT,Wibaux County,"Wibaux County, MT",Regular,50450.0,47950.0,-0.0496,3000.0,True
+7803099999,VI,St. Thomas,"St. Thomas Island, VI",Special,46400.0,44100.0,-0.0496,2760.0,True
+7801099999,VI,St. Croix,"St. Croix Island, VI",Special,40400.0,38400.0,-0.0495,2400.0,True
+5402799999,WV,Hampshire County,"Winchester, VA-WV MSA",Special,56550.0,53750.0,-0.0495,3360.0,True
+4701999999,TN,Carter County,"Johnson City, TN MSA",Special,42400.0,40300.0,-0.0495,2520.0,True
+5184099999,VA,Winchester city,"Winchester, VA-WV MSA",Special,56550.0,53750.0,-0.0495,3360.0,True
+4717199999,TN,Unicoi County,"Johnson City, TN MSA",Special,42400.0,40300.0,-0.0495,2520.0,True
+4717999999,TN,Washington County,"Johnson City, TN MSA",Special,42400.0,40300.0,-0.0495,2520.0,True
+5106999999,VA,Frederick County,"Winchester, VA-WV MSA",Special,56550.0,53750.0,-0.0495,3360.0,True
+4015399999,OK,Woodward County,"Woodward County, OK",Regular,41450.0,39400.0,-0.0495,2460.0,True
+2119799999,KY,Powell County,"Powell County, KY",Special,38400.0,36500.0,-0.0495,2280.0,True
+0609599999,CA,Solano County,"Vallejo, CA MSA",Special,68700.0,65300.0,-0.0495,4080.0,True
+4830199999,TX,Loving County,"Loving County, TX",Special,44450.0,42250.0,-0.0495,2640.0,True
+2109199999,KY,Hancock County,"Hancock County, KY",Special,42550.0,40450.0,-0.0494,2520.0,True
+2122999999,KY,Washington County,"Washington County, KY",Special,44500.0,42300.0,-0.0494,2640.0,True
+4833599999,TX,Mitchell County,"Mitchell County, TX",Special,51600.0,49050.0,-0.0494,3060.0,True
+5407399999,WV,Pleasants County,"Pleasants County, WV",Special,41500.0,39450.0,-0.0494,2460.0,True
+4816999999,TX,Garza County,"Garza County, TX HUD Metro FMR Area",Special,44650.0,42450.0,-0.0493,2640.0,True
+2005399999,KS,Ellsworth County,"Ellsworth County, KS",Special,45700.0,43450.0,-0.0492,2700.0,True
+7802099999,VI,St. John,"St. John Island, VI",Special,62950.0,59850.0,-0.0492,3720.0,True
+6099999999,AS,American Samoa,American Samoa,Special,29500.0,28050.0,-0.0492,1740.0,True
+0500199999,AR,Arkansas County,"Arkansas County, AR",Regular,38600.0,36700.0,-0.0492,2280.0,True
+3610599999,NY,Sullivan County,"Sullivan County, NY",Regular,48750.0,46350.0,-0.0492,2880.0,True
+1808599999,IN,Kosciusko County,"Kosciusko County, IN",Special,48900.0,46500.0,-0.0491,2880.0,True
+4803399999,TX,Borden County,"Borden County, TX",Special,50950.0,48450.0,-0.0491,3000.0,True
+4806599999,TX,Carson County,"Amarillo, TX HUD Metro FMR Area",Special,47850.0,45500.0,-0.0491,2820.0,True
+4837599999,TX,Potter County,"Amarillo, TX HUD Metro FMR Area",Special,47850.0,45500.0,-0.0491,2820.0,True
+4810399999,TX,Crane County,"Crane County, TX",Special,44850.0,42650.0,-0.0491,2640.0,True
+4838199999,TX,Randall County,"Amarillo, TX HUD Metro FMR Area",Special,47850.0,45500.0,-0.0491,2820.0,True
+2006799999,KS,Grant County,"Grant County, KS",Special,45850.0,43600.0,-0.0491,2700.0,True
+3105999999,NE,Fillmore County,"Fillmore County, NE",Special,53950.0,51300.0,-0.0491,3180.0,True
+4801199999,TX,Armstrong County,"Amarillo, TX HUD Metro FMR Area",Special,47850.0,45500.0,-0.0491,2820.0,True
+4000399999,OK,Alfalfa County,"Alfalfa County, OK",Special,49950.0,47500.0,-0.049,2940.0,True
+2011999999,KS,Meade County,"Meade County, KS",Special,48950.0,46550.0,-0.049,2880.0,True
+5103399999,VA,Caroline County,"Caroline County, VA",Regular,54100.0,51450.0,-0.049,3180.0,True
+3715999999,NC,Rowan County,"Rowan County, NC HUD Metro FMR Area",Special,43850.0,41700.0,-0.049,2580.0,True
+1328599999,GA,Troup County,"Troup County, GA",Special,41850.0,39800.0,-0.049,2460.0,True
+2808799999,MS,Lowndes County,"Lowndes County, MS",Special,39850.0,37900.0,-0.0489,2340.0,True
+4005399999,OK,Grant County,"Grant County, OK",Regular,43950.0,41800.0,-0.0489,2580.0,True
+1807399999,IN,Jasper County,"Jasper County, IN HUD Metro FMR Area",Special,51300.0,48800.0,-0.0487,3000.0,True
+3600799999,NY,Broome County,"Binghamton, NY MSA",Special,47250.0,44950.0,-0.0487,2760.0,True
+3610799999,NY,Tioga County,"Binghamton, NY MSA",Special,47250.0,44950.0,-0.0487,2760.0,True
+2211399999,LA,Vermilion Parish,"Vermilion Parish, LA HUD Metro FMR Area",Special,40150.0,38200.0,-0.0486,2340.0,True
+7214999999,PR,Villalba Municipio,"Ponce, PR HUD Metro FMR Area",Regular,16650.0,15850.0,-0.048,960.0,True
+7207599999,PR,Juana Díaz Municipio,"Ponce, PR HUD Metro FMR Area",Regular,16650.0,15850.0,-0.048,960.0,True
+7211399999,PR,Ponce Municipio,"Ponce, PR HUD Metro FMR Area",Regular,16650.0,15850.0,-0.048,960.0,True
+7206799999,PR,Hormigueros Municipio,"Mayagüez, PR HUD Metro FMR Area",Regular,16700.0,15900.0,-0.0479,960.0,True
+7209799999,PR,Mayagüez Municipio,"Mayagüez, PR HUD Metro FMR Area",Regular,16700.0,15900.0,-0.0479,960.0,True
+3717399999,NC,Swain County,"Swain County, NC",Special,41100.0,39150.0,-0.0474,2340.0,True
+3802599999,ND,Dunn County,"Dunn County, ND",Special,68650.0,65400.0,-0.0473,3900.0,True
+1200199999,FL,Alachua County,"Gainesville, FL HUD Metro FMR Area",Special,52000.0,49550.0,-0.0471,2940.0,True
+1204199999,FL,Gilchrist County,"Gainesville, FL HUD Metro FMR Area",Special,52000.0,49550.0,-0.0471,2940.0,True
+0503199999,AR,Craighead County,"Jonesboro, AR HUD Metro FMR Area",Regular,39650.0,37800.0,-0.0467,2220.0,True
+3801599999,ND,Burleigh County,"Bismarck, ND MSA",Special,59250.0,56500.0,-0.0464,3300.0,True
+3805999999,ND,Morton County,"Bismarck, ND MSA",Special,59250.0,56500.0,-0.0464,3300.0,True
+3806599999,ND,Oliver County,"Bismarck, ND MSA",Special,59250.0,56500.0,-0.0464,3300.0,True
+3810199999,ND,Ward County,"Ward County, ND HUD Metro FMR Area",Special,56150.0,53550.0,-0.0463,3120.0,True
+3105199999,NE,Dixon County,"Dixon County, NE",Special,49600.0,47350.0,-0.0454,2700.0,True
+0804399999,CO,Fremont County,"Fremont County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0805399999,CO,Hinsdale County,"Hinsdale County, CO",Regular,51000.0,48700.0,-0.0451,2760.0,True
+0812599999,CO,Yuma County,"Yuma County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0800999999,CO,Baca County,"Baca County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+2811599999,MS,Pontotoc County,"Pontotoc County, MS",Regular,37700.0,36000.0,-0.0451,2040.0,True
+0806199999,CO,Kiowa County,"Kiowa County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0805799999,CO,Jackson County,"Jackson County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0801199999,CO,Bent County,"Bent County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0805599999,CO,Huerfano County,"Huerfano County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0801799999,CO,Cheyenne County,"Cheyenne County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0800399999,CO,Alamosa County,"Alamosa County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0812199999,CO,Washington County,"Washington County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0806399999,CO,Kit Carson County,"Kit Carson County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0807199999,CO,Las Animas County,"Las Animas County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0802199999,CO,Conejos County,"Conejos County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0802399999,CO,Costilla County,"Costilla County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0807399999,CO,Lincoln County,"Lincoln County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0802599999,CO,Crowley County,"Crowley County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0802799999,CO,Custer County,"Custer County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0802999999,CO,Delta County,"Delta County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0807999999,CO,Mineral County,"Mineral County, CO",Regular,51000.0,48700.0,-0.0451,2760.0,True
+0808199999,CO,Moffat County,"Moffat County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0808399999,CO,Montezuma County,"Montezuma County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0808599999,CO,Montrose County,"Montrose County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0807599999,CO,Logan County,"Logan County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0808799999,CO,Morgan County,"Morgan County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0808999999,CO,Otero County,"Otero County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0809999999,CO,Prowers County,"Prowers County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0810199999,CO,Pueblo County,"Pueblo, CO MSA",Special,51000.0,48700.0,-0.0451,2760.0,True
+0811599999,CO,Sedgwick County,"Sedgwick County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0811199999,CO,San Juan County,"San Juan County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0810999999,CO,Saguache County,"Saguache County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0810599999,CO,Rio Grande County,"Rio Grande County, CO",Special,51000.0,48700.0,-0.0451,2760.0,True
+0810399999,CO,Rio Blanco County,"Rio Blanco County, CO",Regular,51000.0,48700.0,-0.0451,2760.0,True
+4816199999,TX,Freestone County,"Freestone County, TX",Special,43800.0,41850.0,-0.0445,2340.0,True
+6601099999,GU,Guam,Guam,Special,48450.0,46300.0,-0.0444,2580.0,True
+2204799999,LA,Iberville Parish,"Iberville Parish, LA HUD Metro FMR Area",Special,39500.0,37750.0,-0.0443,2100.0,True
+4841599999,TX,Scurry County,"Scurry County, TX",Regular,44150.0,42200.0,-0.0442,2340.0,True
+2117799999,KY,Muhlenberg County,"Muhlenberg County, KY",Special,37900.0,36250.0,-0.0435,1980.0,True
+2001199999,KS,Bourbon County,"Bourbon County, KS",Special,45150.0,43250.0,-0.0421,2280.0,True
+0509599999,AR,Monroe County,"Monroe County, AR",Regular,37100.0,35550.0,-0.0418,1860.0,True
+3801399999,ND,Burke County,"Burke County, ND",Special,63300.0,60700.0,-0.0411,3120.0,True
+7211599999,PR,Quebradillas Municipio,"Arecibo, PR MSA",Special,17050.0,16350.0,-0.0411,840.0,True
+7201399999,PR,Arecibo Municipio,"Arecibo, PR MSA",Special,17050.0,16350.0,-0.0411,840.0,True
+7202799999,PR,Camuy Municipio,"Arecibo, PR MSA",Special,17050.0,16350.0,-0.0411,840.0,True
+7206599999,PR,Hatillo Municipio,"Arecibo, PR MSA",Special,17050.0,16350.0,-0.0411,840.0,True
+4014799999,OK,Washington County,"Washington County, OK",Special,44050.0,42250.0,-0.0409,2160.0,True
+2907599999,MO,Gentry County,"Gentry County, MO",Special,40400.0,38750.0,-0.0408,1980.0,True
+3400999999,NJ,Cape May County,"Cape May County, NJ HUD Metro FMR Area",Special,60350.0,57900.0,-0.0406,2940.0,True
+3809799999,ND,Traill County,"Traill County, ND",Special,60950.0,58500.0,-0.0402,2940.0,True
+4836999999,TX,Parmer County,"Parmer County, TX",Special,43600.0,41850.0,-0.0401,2100.0,True
+0401299999,AZ,La Paz County,"La Paz County, AZ",Special,35000.0,33600.0,-0.04,1680.0,True
+2903599999,MO,Carter County,"Carter County, MO",Special,40350.0,38750.0,-0.0397,1920.0,True
+3800799999,ND,Billings County,"Billings County, ND",Special,57900.0,55600.0,-0.0397,2760.0,True
+5001335875,VT,Isle La Motte town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001127700,VT,Georgia town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001367000,VT,South Hero town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001350650,VT,North Hero town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001127100,VT,Franklin town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001329275,VT,Grand Isle town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000764300,VT,Shelburne town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001145850,VT,Montgomery town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000762050,VT,St. George town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001161675,VT,St. Albans city,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000759275,VT,Richmond town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001159125,VT,Richford town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000745250,VT,Milton town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000736700,VT,Jericho town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000734600,VT,Huntington town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000733475,VT,Hinesburg town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000724400,VT,Essex Junction city,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000724175,VT,Essex town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000706550,VT,Bolton town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000710300,VT,Buels gore,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000710675,VT,Burlington city,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000766175,VT,South Burlington city,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000714875,VT,Colchester town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000713300,VT,Charlotte town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001105425,VT,Berkshire town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001300860,VT,Alburgh town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001161750,VT,St. Albans town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000780350,VT,Westford town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001126500,VT,Fletcher town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001164600,VT,Sheldon town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001133025,VT,Highgate town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+1815999999,IN,Tipton County,"Tipton County, IN HUD Metro FMR Area",Special,47050.0,45200.0,-0.0393,2220.0,True
+5000784475,VT,Williston town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000785150,VT,Winooski city,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001102500,VT,Bakersfield town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5000773975,VT,Underhill town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001171725,VT,Swanton town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001124050,VT,Enosburgh town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001124925,VT,Fairfax town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+5001125225,VT,Fairfield town,"Burlington-South Burlington, VT MSA",Special,64900.0,62350.0,-0.0393,3060.0,True
+0502399999,AR,Cleburne County,"Cleburne County, AR",Regular,37100.0,35650.0,-0.0391,1740.0,True
+3901399999,OH,Belmont County,"Wheeling, WV-OH MSA",Special,41050.0,39450.0,-0.039,1920.0,True
+0508199999,AR,Little River County,"Little River County, AR HUD Metro FMR Area",Regular,39750.0,38200.0,-0.039,1860.0,True
+5406999999,WV,Ohio County,"Wheeling, WV-OH MSA",Special,41050.0,39450.0,-0.039,1920.0,True
+5405199999,WV,Marshall County,"Wheeling, WV-OH MSA",Special,41050.0,39450.0,-0.039,1920.0,True
+4814999999,TX,Fayette County,"Fayette County, TX",Special,51050.0,49100.0,-0.0382,2340.0,True
+5603799999,WY,Sweetwater County,"Sweetwater County, WY",Special,53750.0,51700.0,-0.0381,2460.0,True
+7210999999,PR,Patillas Municipio,"Guayama, PR MSA",Regular,14500.0,13950.0,-0.0379,660.0,True
+7201599999,PR,Arroyo Municipio,"Guayama, PR MSA",Regular,14500.0,13950.0,-0.0379,660.0,True
+7205799999,PR,Guayama Municipio,"Guayama, PR MSA",Regular,14500.0,13950.0,-0.0379,660.0,True
+5302999999,WA,Island County,"Island County, WA",Special,55700.0,53600.0,-0.0377,2520.0,True
+3009199999,MT,Sheridan County,"Sheridan County, MT",Regular,49250.0,47400.0,-0.0376,2220.0,True
+3800199999,ND,Adams County,"Adams County, ND",Special,55850.0,53750.0,-0.0376,2520.0,True
+2912799999,MO,Marion County,"Marion County, MO",Special,41800.0,40250.0,-0.0371,1860.0,True
+1811399999,IN,Noble County,"Noble County, IN",Special,45000.0,43350.0,-0.0367,1980.0,True
+0800799999,CO,Archuleta County,"Archuleta County, CO",Special,51000.0,49150.0,-0.0363,2220.0,True
+1300999999,GA,Baldwin County,"Baldwin County, GA",Special,39950.0,38500.0,-0.0363,1740.0,True
+3707799999,NC,Granville County,"Granville County, NC",Special,45550.0,43900.0,-0.0362,1980.0,True
+2808599999,MS,Lincoln County,"Lincoln County, MS",Special,37350.0,36000.0,-0.0361,1620.0,True
+5604199999,WY,Uinta County,"Uinta County, WY",Special,51800.0,49950.0,-0.0357,2220.0,True
+2013199999,KS,Nemaha County,"Nemaha County, KS",Special,53300.0,51400.0,-0.0356,2280.0,True
+1910599999,IA,Jones County,"Jones County, IA HUD Metro FMR Area",Regular,50650.0,48850.0,-0.0355,2160.0,True
+4007399999,OK,Kingfisher County,"Kingfisher County, OK",Special,42500.0,41050.0,-0.0341,1740.0,True
+1814799999,IN,Spencer County,"Spencer County, IN",Special,51450.0,49700.0,-0.034,2100.0,True
+3501599999,NM,Eddy County,"Eddy County, NM",Special,51800.0,50050.0,-0.0338,2100.0,True
+4821399999,TX,Henderson County,"Henderson County, TX",Special,43300.0,41850.0,-0.0335,1740.0,True
+4809399999,TX,Comanche County,"Comanche County, TX",Special,43300.0,41850.0,-0.0335,1740.0,True
+5119399999,VA,Westmoreland County,"Westmoreland County, VA",Regular,45150.0,43650.0,-0.0332,1800.0,True
+4711399999,TN,Madison County,"Jackson, TN HUD Metro FMR Area",Special,41100.0,39750.0,-0.0328,1620.0,True
+4702399999,TN,Chester County,"Jackson, TN HUD Metro FMR Area",Special,41100.0,39750.0,-0.0328,1620.0,True
+6999999999,MP,Northern Mariana Islands,Northern Mariana Islands,Special,29050.0,28100.0,-0.0327,1140.0,True
+4817599999,TX,Goliad County,"Victoria, TX MSA",Special,43400.0,42000.0,-0.0323,1680.0,True
+4603599999,SD,Davison County,"Davison County, SD",Regular,49500.0,47900.0,-0.0323,1920.0,True
+4846999999,TX,Victoria County,"Victoria, TX MSA",Special,43400.0,42000.0,-0.0323,1680.0,True
+2806799999,MS,Jones County,"Jones County, MS",Special,37350.0,36150.0,-0.0321,1440.0,True
+3915399999,OH,Summit County,"Akron, OH MSA",Special,50150.0,48550.0,-0.0319,1920.0,True
+3913399999,OH,Portage County,"Akron, OH MSA",Special,50150.0,48550.0,-0.0319,1920.0,True
+1904199999,IA,Clay County,"Clay County, IA",Special,48900.0,47350.0,-0.0317,1860.0,True
+2016399999,KS,Rooks County,"Rooks County, KS",Special,44250.0,42850.0,-0.0316,1680.0,True
+4829599999,TX,Lipscomb County,"Lipscomb County, TX",Special,44500.0,43100.0,-0.0315,1680.0,True
+5114799999,VA,Prince Edward County,"Prince Edward County, VA",Regular,41250.0,39950.0,-0.0315,1560.0,True
+2102799999,KY,Breckinridge County,"Breckinridge County, KY",Special,38250.0,37050.0,-0.0314,1440.0,True
+3709999999,NC,Jackson County,"Jackson County, NC",Special,40400.0,39150.0,-0.0309,1500.0,True
+2201599999,LA,Bossier Parish,"Shreveport-Bossier City, LA MSA",Special,40850.0,39600.0,-0.0306,1500.0,True
+2201799999,LA,Caddo Parish,"Shreveport-Bossier City, LA MSA",Special,40850.0,39600.0,-0.0306,1500.0,True
+2203199999,LA,De Soto Parish,"Shreveport-Bossier City, LA MSA",Special,40850.0,39600.0,-0.0306,1500.0,True
+1802799999,IN,Daviess County,"Daviess County, IN",Special,47350.0,45900.0,-0.0306,1740.0,True
+4818199999,TX,Grayson County,"Sherman-Denison, TX MSA",Special,49150.0,47650.0,-0.0305,1800.0,True
+4805399999,TX,Burnet County,"Burnet County, TX",Special,50000.0,48500.0,-0.03,1800.0,True
+5513999999,WI,Winnebago County,"Oshkosh-Neenah, WI MSA",Special,51800.0,50250.0,-0.0299,1860.0,True
+2000599999,KS,Atchison County,"Atchison County, KS",Special,45150.0,43800.0,-0.0299,1620.0,True
+1713799999,IL,Morgan County,"Morgan County, IL",Special,47150.0,45750.0,-0.0297,1680.0,True
+4610199999,SD,Moody County,"Moody County, SD",Regular,52600.0,51050.0,-0.0295,1860.0,True
+2115199999,KY,Madison County,"Madison County, KY",Special,44200.0,42900.0,-0.0294,1560.0,True
+4103799999,OR,Lake County,"Lake County, OR",Special,44150.0,42850.0,-0.0294,1560.0,True
+4825999999,TX,Kendall County,"Kendall County, TX HUD Metro FMR Area",Special,71950.0,69850.0,-0.0292,2520.0,True
+2008399999,KS,Hodgeman County,"Hodgeman County, KS",Special,45250.0,43950.0,-0.0287,1560.0,True
+2710199999,MN,Murray County,"Murray County, MN",Special,50450.0,49000.0,-0.0287,1740.0,True
+2500940710,MA,Methuen city,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+2500946365,MA,North Andover town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+2500977150,MA,West Newbury town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+3301552900,NH,Newton town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+2500934550,MA,Lawrence city,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+2500907420,MA,Boxford town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+2500929405,MA,Haverhill city,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+2500927620,MA,Groveland town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+2500925625,MA,Georgetown town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+2500940430,MA,Merrimac town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+3301540100,NH,Kingston town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+2500901465,MA,Andover town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+3301567620,NH,Sandown town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+3301512100,NH,Chester town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+3301502340,NH,Atkinson town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+3301562500,NH,Plaistow town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+3301564020,NH,Raymond town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+3301566660,NH,Salem town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+3301517140,NH,Danville town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+3301585780,NH,Windham town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+3301517940,NH,Derry town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+3301527940,NH,Fremont town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+3301532900,NH,Hampstead town,"Lawrence, MA-NH HUD Metro FMR Area",Special,70650.0,68650.0,-0.0283,2400.0,True
+1716999999,IL,Schuyler County,"Schuyler County, IL",Special,46150.0,44850.0,-0.0282,1560.0,True
+0501599999,AR,Carroll County,"Carroll County, AR",Regular,39900.0,38800.0,-0.0276,1320.0,True
+2114199999,KY,Logan County,"Logan County, KY",Special,40400.0,39300.0,-0.0272,1320.0,True
+1700999999,IL,Brown County,"Brown County, IL",Special,46250.0,45000.0,-0.027,1500.0,True
+4000799999,OK,Beaver County,"Beaver County, OK",Regular,39500.0,38450.0,-0.0266,1260.0,True
+1718999999,IL,Washington County,"Washington County, IL",Special,51050.0,49700.0,-0.0264,1620.0,True
+3805799999,ND,Mercer County,"Mercer County, ND",Special,55550.0,54100.0,-0.0261,1740.0,True
+2911799999,MO,Livingston County,"Livingston County, MO",Special,42250.0,41150.0,-0.026,1320.0,True
+2716799999,MN,Wilkin County,"Wilkin County, MN",Special,50350.0,49050.0,-0.0258,1560.0,True
+4205999999,PA,Greene County,"Greene County, PA",Special,46550.0,45350.0,-0.0258,1440.0,True
+2117399999,KY,Montgomery County,"Montgomery County, KY",Special,39100.0,38100.0,-0.0256,1200.0,True
+3809399999,ND,Stutsman County,"Stutsman County, ND",Special,55400.0,54000.0,-0.0253,1680.0,True
+2714999999,MN,Stevens County,"Stevens County, MN",Special,51500.0,50200.0,-0.0252,1560.0,True
+0102999999,AL,Cleburne County,"Cleburne County, AL",Special,39700.0,38700.0,-0.0252,1200.0,True
+2017999999,KS,Sheridan County,"Sheridan County, KS",Special,51750.0,50450.0,-0.0251,1560.0,True
+2601599999,MI,Barry County,"Barry County, MI HUD Metro FMR Area",Special,51800.0,50500.0,-0.0251,1560.0,True
+2602799999,MI,Cass County,"Cass County, MI HUD Metro FMR Area",Special,46050.0,44900.0,-0.025,1380.0,True
+2710799999,MN,Norman County,"Norman County, MN",Special,50250.0,49000.0,-0.0249,1500.0,True
+4004799999,OK,Garfield County,"Enid, OK MSA",Special,44600.0,43500.0,-0.0247,1320.0,True
+5113799999,VA,Orange County,"Orange County, VA",Regular,58250.0,56850.0,-0.024,1680.0,True
+0806799999,CO,La Plata County,"La Plata County, CO",Regular,58750.0,57350.0,-0.0238,1680.0,True
+1905599999,IA,Delaware County,"Delaware County, IA",Special,48450.0,47300.0,-0.0237,1380.0,True
+4828599999,TX,Lavaca County,"Lavaca County, TX",Special,46850.0,45750.0,-0.0235,1320.0,True
+1717199999,IL,Scott County,"Scott County, IL",Special,49400.0,48250.0,-0.0233,1380.0,True
+2602999999,MI,Charlevoix County,"Charlevoix County, MI",Special,49850.0,48700.0,-0.0231,1380.0,True
+4003999999,OK,Custer County,"Custer County, OK",Special,41650.0,40700.0,-0.0228,1140.0,True
+1706399999,IL,Grundy County,"Grundy County, IL HUD Metro FMR Area",Special,59400.0,58050.0,-0.0227,1620.0,True
+4207399999,PA,Lawrence County,"Lawrence County, PA HUD Metro FMR Area",Regular,44450.0,43450.0,-0.0225,1200.0,True
+4850199999,TX,Yoakum County,"Yoakum County, TX",Special,49200.0,48100.0,-0.0224,1320.0,True
+2211599999,LA,Vernon Parish,"Vernon Parish, LA",Special,35900.0,35100.0,-0.0223,960.0,True
+5504999999,WI,Iowa County,"Iowa County, WI HUD Metro FMR Area",Special,56700.0,55450.0,-0.022,1500.0,True
+4011799999,OK,Pawnee County,"Pawnee County, OK HUD Metro FMR Area",Regular,39050.0,38200.0,-0.0218,1020.0,True
+4803599999,TX,Bosque County,"Bosque County, TX HUD Metro FMR Area",Special,43500.0,42550.0,-0.0218,1140.0,True
+4901199999,UT,Davis County,"Ogden, UT MSA",Regular,60250.0,58950.0,-0.0216,1560.0,True
+4905799999,UT,Weber County,"Ogden, UT MSA",Regular,60250.0,58950.0,-0.0216,1560.0,True
+4902999999,UT,Morgan County,"Ogden, UT MSA",Regular,60250.0,58950.0,-0.0216,1560.0,True
+1700199999,IL,Adams County,"Adams County, IL",Special,46550.0,45550.0,-0.0215,1200.0,True
+0400199999,AZ,Apache County,"Apache County, AZ",Special,35000.0,34250.0,-0.0214,900.0,True
+3502799999,NM,Lincoln County,"Lincoln County, NM",Regular,37700.0,36900.0,-0.0212,960.0,True
+3715799999,NC,Rockingham County,"Rockingham County, NC HUD Metro FMR Area",Special,40000.0,39150.0,-0.0212,1020.0,True
+3712599999,NC,Moore County,"Pinehurst-Southern Pines, NC MSA",Special,54300.0,53150.0,-0.0212,1380.0,True
+3912399999,OH,Ottawa County,"Ottawa County, OH HUD Metro FMR Area",Special,52450.0,51350.0,-0.021,1320.0,True
+3611199999,NY,Ulster County,"Kingston, NY MSA",Regular,59900.0,58650.0,-0.0209,1500.0,True
+5507999999,WI,Milwaukee County,"Milwaukee-Waukesha, WI MSA",Special,55350.0,54200.0,-0.0208,1380.0,True
+5508999999,WI,Ozaukee County,"Milwaukee-Waukesha, WI MSA",Special,55350.0,54200.0,-0.0208,1380.0,True
+5513199999,WI,Washington County,"Milwaukee-Waukesha, WI MSA",Special,55350.0,54200.0,-0.0208,1380.0,True
+5513399999,WI,Waukesha County,"Milwaukee-Waukesha, WI MSA",Special,55350.0,54200.0,-0.0208,1380.0,True
+3109999999,NE,Kearney County,"Kearney County, NE",Special,50700.0,49650.0,-0.0207,1260.0,True
+2015199999,KS,Pratt County,"Pratt County, KS",Special,43750.0,42850.0,-0.0206,1080.0,True
+1815199999,IN,Steuben County,"Steuben County, IN",Special,48850.0,47850.0,-0.0205,1200.0,True
+1906799999,IA,Floyd County,"Floyd County, IA",Special,49050.0,48050.0,-0.0204,1200.0,True
+3708799999,NC,Haywood County,"Haywood County, NC",Special,44250.0,43350.0,-0.0203,1080.0,True
+5000385675,VT,Woodford town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+5000385075,VT,Winhall town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+5000371425,VT,Sunderland town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+5000369775,VT,Stamford town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+5000363550,VT,Shaftsbury town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+5000363175,VT,Searsburg town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+5000301450,VT,Arlington town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+5000361000,VT,Rupert town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+5000358600,VT,Readsboro town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+5000362875,VT,Sandgate town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+5000357025,VT,Pownal town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+5000355000,VT,Peru town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+5000342850,VT,Manchester town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+5000339025,VT,Landgrove town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+5000327962,VT,Glastenbury town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+5000317725,VT,Dorset town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+5000304825,VT,Bennington town,"Bennington County, VT",Special,54450.0,53350.0,-0.0202,1320.0,True
+1808799999,IN,LaGrange County,"LaGrange County, IN",Special,49700.0,48700.0,-0.0201,1200.0,True
+2703599999,MN,Crow Wing County,"Crow Wing County, MN",Special,50000.0,49000.0,-0.02,1200.0,True
+2702399999,MN,Chippewa County,"Chippewa County, MN",Special,50000.0,49000.0,-0.02,1200.0,True
+1919599999,IA,Worth County,"Worth County, IA",Special,50900.0,49900.0,-0.0196,1200.0,True
+3201599999,NV,Lander County,"Lander County, NV",Regular,53800.0,52750.0,-0.0195,1260.0,True
+4400374300,RI,Warwick city,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400377720,RI,West Greenwich town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400322240,RI,East Greenwich town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400378440,RI,West Warwick town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400173760,RI,Warren town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400109280,RI,Bristol town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400105140,RI,Barrington town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400318640,RI,Coventry town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400536820,RI,Jamestown town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+2500562430,MA,Somerset town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400570880,RI,Tiverton town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+1915799999,IA,Poweshiek County,"Poweshiek County, IA",Regular,49450.0,48500.0,-0.0192,1140.0,True
+4400967460,RI,South Kingstown town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400961160,RI,Richmond town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400948340,RI,Narragansett town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400925300,RI,Exeter town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400914500,RI,Charlestown town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400780780,RI,Woonsocket city,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400766200,RI,Smithfield town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400764220,RI,Scituate town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400759000,RI,Providence city,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400542400,RI,Little Compton town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400754640,RI,Pawtucket city,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+2500560645,MA,Seekonk town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400741500,RI,Lincoln town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400737720,RI,Johnston town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400730340,RI,Glocester town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400727460,RI,Foster town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400722960,RI,East Providence city,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400720080,RI,Cumberland town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400719180,RI,Cranston city,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400714140,RI,Central Falls city,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400711800,RI,Burrillville town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400752480,RI,North Smithfield town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400951580,RI,North Kingstown town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+4400751760,RI,North Providence town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+2500546598,MA,North Attleborough Town ci,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+2500556375,MA,Rehoboth town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+2500568750,MA,Swansea town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+2500577570,MA,Westport town,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+2500502690,MA,Attleboro city,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+2500523000,MA,Fall River city,"Providence-Fall River, RI-MA HUD Metro FMR Area",Special,57150.0,56050.0,-0.0192,1320.0,True
+3610999999,NY,Tompkins County,"Ithaca, NY MSA",Regular,60150.0,59000.0,-0.0191,1380.0,True
+3807799999,ND,Richland County,"Richland County, ND",Special,55050.0,54000.0,-0.0191,1260.0,True
+2715599999,MN,Traverse County,"Traverse County, MN",Special,49950.0,49000.0,-0.019,1140.0,True
+2804199999,MS,Greene County,"Greene County, MS",Special,36900.0,36200.0,-0.019,840.0,True
+0500999999,AR,Boone County,"Boone County, AR",Regular,37500.0,36800.0,-0.0187,840.0,True
+5503599999,WI,Eau Claire County,"Eau Claire, WI MSA",Special,51600.0,50650.0,-0.0184,1140.0,True
+5501799999,WI,Chippewa County,"Eau Claire, WI MSA",Special,51600.0,50650.0,-0.0184,1140.0,True
+4208199999,PA,Lycoming County,"Williamsport, PA MSA",Special,43900.0,43100.0,-0.0182,960.0,True
+2106199999,KY,Edmonson County,"Bowling Green, KY HUD Metro FMR Area",Regular,41450.0,40700.0,-0.0181,900.0,True
+2122799999,KY,Warren County,"Bowling Green, KY HUD Metro FMR Area",Regular,41450.0,40700.0,-0.0181,900.0,True
+4601599999,SD,Brule County,"Brule County, SD",Regular,49850.0,48950.0,-0.0181,1080.0,True
+4609399999,SD,Meade County,"Meade County, SD HUD Metro FMR Area",Regular,49900.0,49000.0,-0.018,1080.0,True
+1605799999,ID,Latah County,"Latah County, ID",Regular,47800.0,46950.0,-0.0178,1020.0,True
+1706799999,IL,Hancock County,"Hancock County, IL",Special,45950.0,45150.0,-0.0174,960.0,True
+2005599999,KS,Finney County,"Finney County, KS",Special,46700.0,45900.0,-0.0171,960.0,True
+2301356135,ME,Owls Head town,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2119199999,KY,Pendleton County,"Cincinnati, OH-KY-IN  HUD Metro FMR Area",Special,55900.0,54950.0,-0.017,1140.0,True
+2301363590,ME,Rockland city,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2111799999,KY,Kenton County,"Cincinnati, OH-KY-IN  HUD Metro FMR Area",Special,55900.0,54950.0,-0.017,1140.0,True
+2301344165,ME,Matinicus Isle plantation,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+1802999999,IN,Dearborn County,"Cincinnati, OH-KY-IN  HUD Metro FMR Area",Special,55900.0,54950.0,-0.017,1140.0,True
+2301380425,ME,Washington town,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2301380215,ME,Warren town,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2301379130,ME,Vinalhaven town,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2301378115,ME,Union town,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2301376365,ME,Thomaston town,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2301372585,ME,South Thomaston town,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2107799999,KY,Gallatin County,"Cincinnati, OH-KY-IN  HUD Metro FMR Area",Special,55900.0,54950.0,-0.017,1140.0,True
+2301365130,ME,St. George town,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2101599999,KY,Boone County,"Cincinnati, OH-KY-IN  HUD Metro FMR Area",Special,55900.0,54950.0,-0.017,1140.0,True
+3916599999,OH,Warren County,"Cincinnati, OH-KY-IN  HUD Metro FMR Area",Special,55900.0,54950.0,-0.017,1140.0,True
+3906199999,OH,Hamilton County,"Cincinnati, OH-KY-IN  HUD Metro FMR Area",Special,55900.0,54950.0,-0.017,1140.0,True
+1811599999,IN,Ohio County,"Cincinnati, OH-KY-IN  HUD Metro FMR Area",Special,55900.0,54950.0,-0.017,1140.0,True
+3901799999,OH,Butler County,"Cincinnati, OH-KY-IN  HUD Metro FMR Area",Special,55900.0,54950.0,-0.017,1140.0,True
+2102399999,KY,Bracken County,"Cincinnati, OH-KY-IN  HUD Metro FMR Area",Special,55900.0,54950.0,-0.017,1140.0,True
+2301363660,ME,Rockport town,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2103799999,KY,Campbell County,"Cincinnati, OH-KY-IN  HUD Metro FMR Area",Special,55900.0,54950.0,-0.017,1140.0,True
+3902599999,OH,Clermont County,"Cincinnati, OH-KY-IN  HUD Metro FMR Area",Special,55900.0,54950.0,-0.017,1140.0,True
+2301309725,ME,Camden town,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2301315125,ME,Criehaven UT,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2301315780,ME,Cushing town,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2301326805,ME,Friendship town,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2301333840,ME,Hope town,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2301301465,ME,Appleton town,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2301335135,ME,Isle au Haut town,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2301351620,ME,North Haven town,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+2301347962,ME,Muscle Ridge Island UT,"Knox County, ME",Special,50000.0,49150.0,-0.017,1020.0,True
+1802399999,IN,Clinton County,"Clinton County, IN",Special,44550.0,43800.0,-0.0168,900.0,True
+0110999999,AL,Pike County,"Pike County, AL",Special,38850.0,38200.0,-0.0167,780.0,True
+2915999999,MO,Pettis County,"Pettis County, MO",Special,39400.0,38750.0,-0.0165,780.0,True
+5602399999,WY,Lincoln County,"Lincoln County, WY",Special,57750.0,56800.0,-0.0165,1140.0,True
+0510999999,AR,Pike County,"Pike County, AR",Regular,36500.0,35900.0,-0.0164,720.0,True
+2205399999,LA,Jefferson Davis Parish,"Jefferson Davis Parish, LA HUD Metro FMR Area",Special,40300.0,39650.0,-0.0161,780.0,True
+3503999999,NM,Rio Arriba County,"Rio Arriba County, NM",Regular,37450.0,36850.0,-0.016,720.0,True
+3810599999,ND,Williams County,"Williams County, ND",Special,56500.0,55600.0,-0.0159,1080.0,True
+2903399999,MO,Carroll County,"Carroll County, MO",Special,41250.0,40600.0,-0.0158,780.0,True
+2018599999,KS,Stafford County,"Stafford County, KS",Special,45000.0,44300.0,-0.0156,840.0,True
+3610199999,NY,Steuben County,"Steuben County, NY",Special,45650.0,44950.0,-0.0153,840.0,True
+4818399999,TX,Gregg County,"Longview, TX HUD Metro FMR Area",Special,42500.0,41850.0,-0.0153,780.0,True
+4845999999,TX,Upshur County,"Longview, TX HUD Metro FMR Area",Special,42500.0,41850.0,-0.0153,780.0,True
+1711399999,IL,McLean County,"Bloomington, IL MSA",Special,59400.0,58500.0,-0.0152,1080.0,True
+0505599999,AR,Greene County,"Greene County, AR",Regular,36100.0,35550.0,-0.0152,660.0,True
+1902199999,IA,Buena Vista County,"Buena Vista County, IA",Special,49200.0,48450.0,-0.0152,900.0,True
+4005999999,OK,Harper County,"Harper County, OK",Special,39700.0,39100.0,-0.0151,720.0,True
+4209399999,PA,Montour County,"Montour County, PA",Special,49850.0,49100.0,-0.015,900.0,True
+4610799999,SD,Potter County,"Potter County, SD",Regular,49850.0,49100.0,-0.015,900.0,True
+2014199999,KS,Osborne County,"Osborne County, KS",Special,43500.0,42850.0,-0.0149,780.0,True
+2705599999,MN,Houston County,"La Crosse-Onalaska, WI-MN HUD Metro FMR Area",Regular,53700.0,52900.0,-0.0149,960.0,True
+5506399999,WI,La Crosse County,"La Crosse-Onalaska, WI-MN HUD Metro FMR Area",Regular,53700.0,52900.0,-0.0149,960.0,True
+4605199999,SD,Grant County,"Grant County, SD",Regular,50800.0,50050.0,-0.0148,900.0,True
+2110199999,KY,Henderson County,"Henderson County, KY",Regular,40450.0,39850.0,-0.0148,720.0,True
+2708599999,MN,McLeod County,"McLeod County, MN",Special,54450.0,53650.0,-0.0147,960.0,True
+4001999999,OK,Carter County,"Carter County, OK",Special,40800.0,40200.0,-0.0147,720.0,True
+3704999999,NC,Craven County,"Craven County, NC",Special,44150.0,43500.0,-0.0147,780.0,True
+4204799999,PA,Elk County,"Elk County, PA",Special,44950.0,44300.0,-0.0145,780.0,True
+2709399999,MN,Meeker County,"Meeker County, MN",Special,51700.0,50950.0,-0.0145,900.0,True
+5106799999,VA,Franklin County,"Franklin County, VA HUD Metro FMR Area",Regular,45400.0,44750.0,-0.0143,780.0,True
+4103399999,OR,Josephine County,"Grants Pass, OR MSA",Special,42400.0,41800.0,-0.0142,720.0,True
+2210199999,LA,St. Mary Parish,"St. Mary Parish, LA",Special,35300.0,34800.0,-0.0142,600.0,True
+1320199999,GA,Miller County,"Miller County, GA",Special,39050.0,38500.0,-0.0141,660.0,True
+1719599999,IL,Whiteside County,"Whiteside County, IL",Special,46100.0,45450.0,-0.0141,780.0,True
+1324999999,GA,Schley County,"Schley County, GA",Special,39050.0,38500.0,-0.0141,660.0,True
+0807799999,CO,Mesa County,"Grand Junction, CO MSA",Special,51000.0,50300.0,-0.0137,840.0,True
+4832999999,TX,Midland County,"Midland, TX HUD Metro FMR Area",Special,55200.0,54450.0,-0.0136,900.0,True
+2209599999,LA,St. John the Baptist Paris,"New Orleans-Metairie, LA HUD Metro FMR Area",Regular,44900.0,44300.0,-0.0134,720.0,True
+2208799999,LA,St. Bernard Parish,"New Orleans-Metairie, LA HUD Metro FMR Area",Regular,44900.0,44300.0,-0.0134,720.0,True
+3906999999,OH,Henry County,"Henry County, OH",Special,48500.0,47850.0,-0.0134,780.0,True
+2207599999,LA,Plaquemines Parish,"New Orleans-Metairie, LA HUD Metro FMR Area",Regular,44900.0,44300.0,-0.0134,720.0,True
+2207199999,LA,Orleans Parish,"New Orleans-Metairie, LA HUD Metro FMR Area",Regular,44900.0,44300.0,-0.0134,720.0,True
+2205199999,LA,Jefferson Parish,"New Orleans-Metairie, LA HUD Metro FMR Area",Regular,44900.0,44300.0,-0.0134,720.0,True
+0212299999,AK,Kenai Peninsula Borough,"Kenai Peninsula Borough, AK",Special,55800.0,55050.0,-0.0134,900.0,True
+2208999999,LA,St. Charles Parish,"New Orleans-Metairie, LA HUD Metro FMR Area",Regular,44900.0,44300.0,-0.0134,720.0,True
+3114399999,NE,Polk County,"Polk County, NE",Special,49300.0,48650.0,-0.0132,780.0,True
+5405399999,WV,Mason County,"Mason County, WV",Special,38050.0,37550.0,-0.0131,600.0,True
+1213199999,FL,Walton County,"Walton County, FL HUD Metro FMR Area",Special,49450.0,48800.0,-0.0131,780.0,True
+0514599999,AR,White County,"White County, AR",Special,38300.0,37800.0,-0.0131,600.0,True
+3006999999,MT,Petroleum County,"Petroleum County, MT",Regular,46100.0,45500.0,-0.013,720.0,True
+4400545460,RI,Middletown town,"Newport-Middleton-Portsmouth, RI HUD Metro FMR Area",Special,69750.0,68850.0,-0.0129,1080.0,True
+0106799999,AL,Henry County,"Henry County, AL HUD Metro FMR Area",Special,42750.0,42200.0,-0.0129,660.0,True
+4400549960,RI,Newport city,"Newport-Middleton-Portsmouth, RI HUD Metro FMR Area",Special,69750.0,68850.0,-0.0129,1080.0,True
+4400557880,RI,Portsmouth town,"Newport-Middleton-Portsmouth, RI HUD Metro FMR Area",Special,69750.0,68850.0,-0.0129,1080.0,True
+4701799999,TN,Carroll County,"Carroll County, TN",Special,39500.0,39000.0,-0.0127,600.0,True
+2609399999,MI,Livingston County,"Livingston County, MI HUD Metro FMR Area",Special,65300.0,64500.0,-0.0123,960.0,True
+3708599999,NC,Harnett County,"Harnett County, NC",Regular,44700.0,44150.0,-0.0123,660.0,True
+1916999999,IA,Story County,"Ames, IA HUD Metro FMR Area",Special,61950.0,61200.0,-0.0121,900.0,True
+3917599999,OH,Wyandot County,"Wyandot County, OH",Special,45350.0,44800.0,-0.0121,660.0,True
+3609799999,NY,Schuyler County,"Schuyler County, NY",Regular,45850.0,45300.0,-0.012,660.0,True
+0514999999,AR,Yell County,"Yell County, AR",Regular,37400.0,36950.0,-0.012,540.0,True
+2707599999,MN,Lake County,"Lake County, MN",Special,50550.0,49950.0,-0.0119,720.0,True
+2814599999,MS,Union County,"Union County, MS",Regular,38150.0,37700.0,-0.0118,540.0,True
+4813599999,TX,Ector County,"Odessa, TX MSA",Special,47050.0,46500.0,-0.0117,660.0,True
+2120599999,KY,Rowan County,"Rowan County, KY",Special,38300.0,37850.0,-0.0117,540.0,True
+2815599999,MS,Webster County,"Webster County, MS",Regular,39250.0,38800.0,-0.0115,540.0,True
+0110399999,AL,Morgan County,"Decatur, AL MSA",Special,44800.0,44300.0,-0.0112,600.0,True
+2913999999,MO,Montgomery County,"Montgomery County, MO",Special,40050.0,39600.0,-0.0112,540.0,True
+0107999999,AL,Lawrence County,"Decatur, AL MSA",Special,44800.0,44300.0,-0.0112,600.0,True
+3803399999,ND,Golden Valley County,"Golden Valley County, ND",Special,54150.0,53550.0,-0.0111,720.0,True
+4814799999,TX,Fannin County,"Fannin County, TX",Special,45200.0,44700.0,-0.0111,600.0,True
+3913599999,OH,Preble County,"Preble County, OH",Special,45600.0,45100.0,-0.011,600.0,True
+2600599999,MI,Allegan County,"Allegan County, MI",Special,50350.0,49800.0,-0.0109,660.0,True
+1708599999,IL,Jo Daviess County,"Jo Daviess County, IL",Special,50350.0,49800.0,-0.0109,660.0,True
+4814399999,TX,Erath County,"Erath County, TX",Special,46100.0,45600.0,-0.0108,600.0,True
+1810199999,IN,Martin County,"Martin County, IN",Special,47350.0,46850.0,-0.0106,600.0,True
+1913999999,IA,Muscatine County,"Muscatine County, IA",Regular,47550.0,47050.0,-0.0105,600.0,True
+1909799999,IA,Jackson County,"Jackson County, IA",Special,47550.0,47050.0,-0.0105,600.0,True
+4100199999,OR,Baker County,"Baker County, OR",Special,43000.0,42550.0,-0.0105,540.0,True
+4849999999,TX,Wood County,"Wood County, TX",Special,43300.0,42850.0,-0.0104,540.0,True
+2121999999,KY,Todd County,"Todd County, KY",Special,38450.0,38050.0,-0.0104,480.0,True
+3005599999,MT,McCone County,"McCone County, MT",Regular,48000.0,47500.0,-0.0104,600.0,True
+2010199999,KS,Lane County,"Lane County, KS",Special,45900.0,45450.0,-0.0098,540.0,True
+5600599999,WY,Campbell County,"Campbell County, WY",Special,56400.0,55850.0,-0.0098,660.0,True
+1805199999,IN,Gibson County,"Gibson County, IN",Special,46450.0,46000.0,-0.0097,540.0,True
+4601199999,SD,Brookings County,"Brookings County, SD",Regular,56650.0,56100.0,-0.0097,660.0,True
+4106399999,OR,Wallowa County,"Wallowa County, OR",Special,42250.0,41850.0,-0.0095,480.0,True
+4801399999,TX,Atascosa County,"Atascosa County, TX HUD Metro FMR Area",Special,43450.0,43050.0,-0.0092,480.0,True
+4505199999,SC,Horry County,"Myrtle Beach-North Myrtle Beach-Conway, SC HUD Metro FMR Area",Special,43400.0,43000.0,-0.0092,480.0,True
+4210999999,PA,Snyder County,"Snyder County, PA",Special,43500.0,43100.0,-0.0092,480.0,True
+1303199999,GA,Bulloch County,"Bulloch County, GA",Special,38850.0,38500.0,-0.009,420.0,True
+4015199999,OK,Woods County,"Woods County, OK",Special,44650.0,44250.0,-0.009,480.0,True
+3901599999,OH,Brown County,"Brown County, OH HUD Metro FMR Area",Special,44250.0,43850.0,-0.009,480.0,True
+1718599999,IL,Wabash County,"Wabash County, IL",Special,45250.0,44850.0,-0.0088,480.0,True
+2121199999,KY,Shelby County,"Shelby County, KY HUD Metro FMR Area",Regular,52900.0,52450.0,-0.0085,540.0,True
+3110999999,NE,Lancaster County,"Lincoln, NE HUD Metro FMR Area",Special,53750.0,53300.0,-0.0084,540.0,True
+4833399999,TX,Mills County,"Mills County, TX",Special,42200.0,41850.0,-0.0083,420.0,True
+2809599999,MS,Monroe County,"Monroe County, MS",Regular,36300.0,36000.0,-0.0083,360.0,True
+4005199999,OK,Grady County,"Grady County, OK HUD Metro FMR Area",Special,48400.0,48000.0,-0.0083,480.0,True
+2900199999,MO,Adair County,"Adair County, MO",Special,42350.0,42000.0,-0.0083,420.0,True
+3713999999,NC,Pasquotank County,"Pasquotank County, NC",Special,42500.0,42150.0,-0.0082,420.0,True
+1313799999,GA,Habersham County,"Habersham County, GA",Special,42500.0,42150.0,-0.0082,420.0,True
+2708999999,MN,Marshall County,"Marshall County, MN",Special,49750.0,49350.0,-0.008,480.0,True
+1905199999,IA,Davis County,"Davis County, IA",Special,49850.0,49450.0,-0.008,480.0,True
+3116799999,NE,Stanton County,"Stanton County, NE",Special,50300.0,49900.0,-0.008,480.0,True
+5000174650,VT,Vergennes city,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000100325,VT,Addison town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000108575,VT,Bridport town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000109025,VT,Bristol town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000116000,VT,Cornwall town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000126300,VT,Ferrisburgh town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000128600,VT,Goshen town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000129575,VT,Granville town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000139325,VT,Leicester town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000140075,VT,Lincoln town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000144350,VT,Middlebury town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000145550,VT,Monkton town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000131525,VT,Hancock town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000153725,VT,Orwell town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000153950,VT,Panton town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000159650,VT,Ripton town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000148700,VT,New Haven town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000162575,VT,Salisbury town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000165050,VT,Shoreham town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000170075,VT,Starksboro town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000176075,VT,Waltham town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000183275,VT,Weybridge town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+5000183800,VT,Whiting town,"Addison County, VT",Special,58050.0,57600.0,-0.0078,540.0,True
+1315599999,GA,Irwin County,"Irwin County, GA",Special,38800.0,38500.0,-0.0077,360.0,True
+3709399999,NC,Hoke County,"Hoke County, NC HUD Metro FMR Area",Special,39450.0,39150.0,-0.0076,360.0,True
+1918399999,IA,Washington County,"Washington County, IA HUD Metro FMR Area",Special,47400.0,47050.0,-0.0074,420.0,True
+1912799999,IA,Marshall County,"Marshall County, IA",Regular,47400.0,47050.0,-0.0074,420.0,True
+4801799999,TX,Bailey County,"Bailey County, TX",Special,43300.0,43000.0,-0.0069,360.0,True
+4846799999,TX,Van Zandt County,"Van Zandt County, TX",Special,43650.0,43350.0,-0.0069,360.0,True
+2700399999,MN,Anoka County,"Minneapolis-St. Paul-Bloomington, MN-WI HUD Metro FMR Area",Special,66200.0,65750.0,-0.0068,540.0,True
+2701999999,MN,Carver County,"Minneapolis-St. Paul-Bloomington, MN-WI HUD Metro FMR Area",Special,66200.0,65750.0,-0.0068,540.0,True
+2702599999,MN,Chisago County,"Minneapolis-St. Paul-Bloomington, MN-WI HUD Metro FMR Area",Special,66200.0,65750.0,-0.0068,540.0,True
+5509399999,WI,Pierce County,"Minneapolis-St. Paul-Bloomington, MN-WI HUD Metro FMR Area",Special,66200.0,65750.0,-0.0068,540.0,True
+2703799999,MN,Dakota County,"Minneapolis-St. Paul-Bloomington, MN-WI HUD Metro FMR Area",Special,66200.0,65750.0,-0.0068,540.0,True
+2705399999,MN,Hennepin County,"Minneapolis-St. Paul-Bloomington, MN-WI HUD Metro FMR Area",Special,66200.0,65750.0,-0.0068,540.0,True
+5510999999,WI,St. Croix County,"Minneapolis-St. Paul-Bloomington, MN-WI HUD Metro FMR Area",Special,66200.0,65750.0,-0.0068,540.0,True
+2714199999,MN,Sherburne County,"Minneapolis-St. Paul-Bloomington, MN-WI HUD Metro FMR Area",Special,66200.0,65750.0,-0.0068,540.0,True
+2713999999,MN,Scott County,"Minneapolis-St. Paul-Bloomington, MN-WI HUD Metro FMR Area",Special,66200.0,65750.0,-0.0068,540.0,True
+2712399999,MN,Ramsey County,"Minneapolis-St. Paul-Bloomington, MN-WI HUD Metro FMR Area",Special,66200.0,65750.0,-0.0068,540.0,True
+2716399999,MN,Washington County,"Minneapolis-St. Paul-Bloomington, MN-WI HUD Metro FMR Area",Special,66200.0,65750.0,-0.0068,540.0,True
+2717199999,MN,Wright County,"Minneapolis-St. Paul-Bloomington, MN-WI HUD Metro FMR Area",Special,66200.0,65750.0,-0.0068,540.0,True
+2705999999,MN,Isanti County,"Minneapolis-St. Paul-Bloomington, MN-WI HUD Metro FMR Area",Special,66200.0,65750.0,-0.0068,540.0,True
+2110799999,KY,Hopkins County,"Hopkins County, KY",Regular,37550.0,37300.0,-0.0067,300.0,True
+4604999999,SD,Faulk County,"Faulk County, SD",Regular,52200.0,51850.0,-0.0067,420.0,True
+5500999999,WI,Brown County,"Green Bay, WI HUD Metro FMR Area",Special,53500.0,53150.0,-0.0065,420.0,True
+2003199999,KS,Coffey County,"Coffey County, KS",Special,46350.0,46050.0,-0.0065,360.0,True
+5506199999,WI,Kewaunee County,"Green Bay, WI HUD Metro FMR Area",Special,53500.0,53150.0,-0.0065,420.0,True
+4010199999,OK,Muskogee County,"Muskogee County, OK",Special,38200.0,37950.0,-0.0065,300.0,True
+3914999999,OH,Shelby County,"Shelby County, OH",Special,48300.0,48000.0,-0.0062,360.0,True
+2707399999,MN,Lac qui Parle County,"Lac qui Parle County, MN",Special,49950.0,49650.0,-0.006,360.0,True
+4821799999,TX,Hill County,"Hill County, TX",Special,42400.0,42150.0,-0.0059,300.0,True
+2011599999,KS,Marion County,"Marion County, KS",Special,43100.0,42850.0,-0.0058,300.0,True
+3900999999,OH,Athens County,"Athens County, OH",Special,44700.0,44450.0,-0.0056,300.0,True
+2120799999,KY,Russell County,"Russell County, KY",Special,36150.0,35950.0,-0.0055,240.0,True
+0206899999,AK,Denali Borough,"Denali Borough, AK",Special,73500.0,73100.0,-0.0054,480.0,True
+2600999999,MI,Antrim County,"Antrim County, MI",Special,46700.0,46450.0,-0.0054,300.0,True
+1813399999,IN,Putnam County,"Putnam County, IN",Special,47000.0,46750.0,-0.0053,300.0,True
+3115199999,NE,Saline County,"Saline County, NE",Special,48050.0,47800.0,-0.0052,300.0,True
+3115599999,NE,Saunders County,"Saunders County, NE HUD Metro FMR Area",Special,59100.0,58800.0,-0.0051,360.0,True
+2709999999,MN,Mower County,"Mower County, MN",Special,49250.0,49000.0,-0.0051,300.0,True
+1714199999,IL,Ogle County,"Ogle County, IL",Special,50850.0,50600.0,-0.0049,300.0,True
+2616599999,MI,Wexford County,"Wexford County, MI",Special,42000.0,41800.0,-0.0048,240.0,True
+3916999999,OH,Wayne County,"Wayne County, OH",Special,44750.0,44550.0,-0.0045,240.0,True
+1803199999,IN,Decatur County,"Decatur County, IN",Special,46850.0,46650.0,-0.0043,240.0,True
+4008399999,OK,Logan County,"Oklahoma City, OK HUD Metro FMR Area",Special,48850.0,48650.0,-0.0041,240.0,True
+4001799999,OK,Canadian County,"Oklahoma City, OK HUD Metro FMR Area",Special,48850.0,48650.0,-0.0041,240.0,True
+4002799999,OK,Cleveland County,"Oklahoma City, OK HUD Metro FMR Area",Special,48850.0,48650.0,-0.0041,240.0,True
+4008799999,OK,McClain County,"Oklahoma City, OK HUD Metro FMR Area",Special,48850.0,48650.0,-0.0041,240.0,True
+4010999999,OK,Oklahoma County,"Oklahoma City, OK HUD Metro FMR Area",Special,48850.0,48650.0,-0.0041,240.0,True
+0801399999,CO,Boulder County,"Boulder, CO MSA",Special,75300.0,75000.0,-0.004,360.0,True
+2711199999,MN,Otter Tail County,"Otter Tail County, MN",Special,50050.0,49850.0,-0.004,240.0,True
+2107999999,KY,Garrard County,"Garrard County, KY",Special,38100.0,37950.0,-0.0039,180.0,True
+5600999999,WY,Converse County,"Converse County, WY",Special,51600.0,51400.0,-0.0039,240.0,True
+2810999999,MS,Pearl River County,"Pearl River County, MS",Special,39150.0,39000.0,-0.0038,180.0,True
+3605999999,NY,Nassau County,"Nassau-Suffolk, NY HUD Metro FMR Area",Regular,82450.0,82150.0,-0.0036,360.0,True
+1809799999,IN,Marion County,"Indianapolis-Carmel, IN HUD Metro FMR Area",Special,55350.0,55150.0,-0.0036,240.0,True
+1814599999,IN,Shelby County,"Indianapolis-Carmel, IN HUD Metro FMR Area",Special,55350.0,55150.0,-0.0036,240.0,True
+1801399999,IN,Brown County,"Indianapolis-Carmel, IN HUD Metro FMR Area",Special,55350.0,55150.0,-0.0036,240.0,True
+1808199999,IN,Johnson County,"Indianapolis-Carmel, IN HUD Metro FMR Area",Special,55350.0,55150.0,-0.0036,240.0,True
+1806399999,IN,Hendricks County,"Indianapolis-Carmel, IN HUD Metro FMR Area",Special,55350.0,55150.0,-0.0036,240.0,True
+1801199999,IN,Boone County,"Indianapolis-Carmel, IN HUD Metro FMR Area",Special,55350.0,55150.0,-0.0036,240.0,True
+1805999999,IN,Hancock County,"Indianapolis-Carmel, IN HUD Metro FMR Area",Special,55350.0,55150.0,-0.0036,240.0,True
+1805799999,IN,Hamilton County,"Indianapolis-Carmel, IN HUD Metro FMR Area",Special,55350.0,55150.0,-0.0036,240.0,True
+1810999999,IN,Morgan County,"Indianapolis-Carmel, IN HUD Metro FMR Area",Special,55350.0,55150.0,-0.0036,240.0,True
+3610399999,NY,Suffolk County,"Nassau-Suffolk, NY HUD Metro FMR Area",Regular,82450.0,82150.0,-0.0036,360.0,True
+0108399999,AL,Limestone County,"Huntsville, AL MSA",Special,57750.0,57550.0,-0.0035,240.0,True
+0108999999,AL,Madison County,"Huntsville, AL MSA",Special,57750.0,57550.0,-0.0035,240.0,True
+3801799999,ND,Cass County,"Fargo, ND-MN MSA",Special,57800.0,57600.0,-0.0035,240.0,True
+2702799999,MN,Clay County,"Fargo, ND-MN MSA",Special,57800.0,57600.0,-0.0035,240.0,True
+4838399999,TX,Reagan County,"Reagan County, TX",Special,43400.0,43250.0,-0.0035,180.0,True
+4205799999,PA,Fulton County,"Fulton County, PA",Special,44250.0,44100.0,-0.0034,180.0,True
+4835999999,TX,Oldham County,"Oldham County, TX HUD Metro FMR Area",Special,43800.0,43650.0,-0.0034,180.0,True
+2005799999,KS,Ford County,"Ford County, KS",Special,43950.0,43800.0,-0.0034,180.0,True
+2117999999,KY,Nelson County,"Nelson County, KY HUD Metro FMR Area",Special,43750.0,43600.0,-0.0034,180.0,True
+1700399999,IL,Alexander County,"Cape Girardeau, MO-IL MSA",Special,45250.0,45100.0,-0.0033,180.0,True
+2016999999,KS,Saline County,"Saline County, KS",Special,45950.0,45800.0,-0.0033,180.0,True
+3607799999,NY,Otsego County,"Otsego County, NY",Regular,45600.0,45450.0,-0.0033,180.0,True
+2903199999,MO,Cape Girardeau County,"Cape Girardeau, MO-IL MSA",Special,45250.0,45100.0,-0.0033,180.0,True
+2901799999,MO,Bollinger County,"Cape Girardeau, MO-IL MSA",Special,45250.0,45100.0,-0.0033,180.0,True
+4503999999,SC,Fairfield County,"Columbia, SC HUD Metro FMR Area",Special,46350.0,46200.0,-0.0032,180.0,True
+3008199999,MT,Ravalli County,"Ravalli County, MT",Regular,46600.0,46450.0,-0.0032,180.0,True
+4506399999,SC,Lexington County,"Columbia, SC HUD Metro FMR Area",Special,46350.0,46200.0,-0.0032,180.0,True
+4507999999,SC,Richland County,"Columbia, SC HUD Metro FMR Area",Special,46350.0,46200.0,-0.0032,180.0,True
+4501799999,SC,Calhoun County,"Columbia, SC HUD Metro FMR Area",Special,46350.0,46200.0,-0.0032,180.0,True
+4508199999,SC,Saluda County,"Columbia, SC HUD Metro FMR Area",Special,46350.0,46200.0,-0.0032,180.0,True
+5508599999,WI,Oneida County,"Oneida County, WI",Special,48150.0,48000.0,-0.0031,180.0,True
+1710599999,IL,Livingston County,"Livingston County, IL",Special,48400.0,48250.0,-0.0031,180.0,True
+3710199999,NC,Johnston County,"Raleigh-Cary, NC MSA",Special,66350.0,66150.0,-0.003,240.0,True
+1200999999,FL,Brevard County,"Palm Bay-Melbourne-Titusville, FL MSA",Special,49950.0,49800.0,-0.003,180.0,True
+3718399999,NC,Wake County,"Raleigh-Cary, NC MSA",Special,66350.0,66150.0,-0.003,240.0,True
+3706999999,NC,Franklin County,"Raleigh-Cary, NC MSA",Special,66350.0,66150.0,-0.003,240.0,True
+2120999999,KY,Scott County,"Lexington-Fayette, KY MSA",Special,51200.0,51050.0,-0.0029,180.0,True
+2111399999,KY,Jessamine County,"Lexington-Fayette, KY MSA",Special,51200.0,51050.0,-0.0029,180.0,True
+5118799999,VA,Warren County,"Warren County, VA HUD Metro FMR Area",Regular,51950.0,51800.0,-0.0029,180.0,True
+2101799999,KY,Bourbon County,"Lexington-Fayette, KY MSA",Special,51200.0,51050.0,-0.0029,180.0,True
+2104999999,KY,Clark County,"Lexington-Fayette, KY MSA",Special,51200.0,51050.0,-0.0029,180.0,True
+2123999999,KY,Woodford County,"Lexington-Fayette, KY MSA",Special,51200.0,51050.0,-0.0029,180.0,True
+2106799999,KY,Fayette County,"Lexington-Fayette, KY MSA",Special,51200.0,51050.0,-0.0029,180.0,True
+5303799999,WA,Kittitas County,"Kittitas County, WA",Regular,53850.0,53700.0,-0.0028,180.0,True
+5508799999,WI,Outagamie County,"Appleton, WI MSA",Regular,55750.0,55600.0,-0.0027,180.0,True
+5002713675,VT,Chester town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002732425,VT,Hartland town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002741275,VT,Ludlow town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002752900,VT,Norwich town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002756050,VT,Plymouth town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002712250,VT,Cavendish town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002708275,VT,Bridgewater town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002701300,VT,Andover town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002702575,VT,Baltimore town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002732275,VT,Hartford town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002756350,VT,Pomfret town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002705800,VT,Bethel town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002702725,VT,Barnard town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002760100,VT,Rochester town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002760850,VT,Royalton town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002763775,VT,Sharon town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002769550,VT,Springfield town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5501599999,WI,Calumet County,"Appleton, WI MSA",Regular,55750.0,55600.0,-0.0027,180.0,True
+5002770375,VT,Stockbridge town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002777500,VT,Weathersfield town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002758375,VT,Reading town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002782000,VT,Weston town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002783050,VT,West Windsor town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002784925,VT,Windsor town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+5002785975,VT,Woodstock town,"Windsor County, VT",Special,54850.0,54700.0,-0.0027,180.0,True
+1328999999,GA,Twiggs County,"Macon-Bibb County, GA HUD Metro FMR Area",Special,38600.0,38500.0,-0.0026,120.0,True
+1316999999,GA,Jones County,"Macon-Bibb County, GA HUD Metro FMR Area",Special,38600.0,38500.0,-0.0026,120.0,True
+1307999999,GA,Crawford County,"Macon-Bibb County, GA HUD Metro FMR Area",Special,38600.0,38500.0,-0.0026,120.0,True
+1306599999,GA,Clinch County,"Clinch County, GA",Special,38600.0,38500.0,-0.0026,120.0,True
+4009799999,OK,Mayes County,"Mayes County, OK",Special,38200.0,38100.0,-0.0026,120.0,True
+1302199999,GA,Bibb County,"Macon-Bibb County, GA HUD Metro FMR Area",Special,38600.0,38500.0,-0.0026,120.0,True
+3703399999,NC,Caswell County,"Caswell County, NC",Special,39250.0,39150.0,-0.0025,120.0,True
+2103599999,KY,Calloway County,"Calloway County, KY",Special,41250.0,41150.0,-0.0024,120.0,True
+4013799999,OK,Stephens County,"Stephens County, OK",Special,40850.0,40750.0,-0.0024,120.0,True
+3611999999,NY,Westchester County,"Westchester County, NY Statutory Exception Area",Special,85000.0,84800.0,-0.0024,240.0,True
+1818199999,IN,White County,"White County, IN",Special,43400.0,43300.0,-0.0023,120.0,True
+5103199999,VA,Campbell County,"Lynchburg, VA MSA",Regular,44250.0,44150.0,-0.0023,120.0,True
+5101999999,VA,Bedford County,"Lynchburg, VA MSA",Regular,44250.0,44150.0,-0.0023,120.0,True
+5101199999,VA,Appomattox County,"Lynchburg, VA MSA",Regular,44250.0,44150.0,-0.0023,120.0,True
+5168099999,VA,Lynchburg city,"Lynchburg, VA MSA",Regular,44250.0,44150.0,-0.0023,120.0,True
+5100999999,VA,Amherst County,"Lynchburg, VA MSA",Regular,44250.0,44150.0,-0.0023,120.0,True
+2910199999,MO,Johnson County,"Johnson County, MO",Special,45850.0,45750.0,-0.0022,120.0,True
+1715799999,IL,Randolph County,"Randolph County, IL",Special,47050.0,46950.0,-0.0021,120.0,True
+3107399999,NE,Gosper County,"Gosper County, NE",Special,47150.0,47050.0,-0.0021,120.0,True
+0608999999,CA,Shasta County,"Redding, CA MSA",Regular,48650.0,48550.0,-0.0021,120.0,True
+2601999999,MI,Benzie County,"Benzie County, MI HUD Metro FMR Area",Special,47850.0,47750.0,-0.0021,120.0,True
+1812599999,IN,Pike County,"Pike County, IN",Special,46800.0,46700.0,-0.0021,120.0,True
+1916399999,IA,Scott County,"Davenport-Moline-Rock Island, IA-IL MSA",Special,48850.0,48750.0,-0.002,120.0,True
+4611199999,SD,Sanborn County,"Sanborn County, SD",Regular,49050.0,48950.0,-0.002,120.0,True
+1804799999,IN,Franklin County,"Franklin County, IN HUD Metro FMR Area",Special,48800.0,48700.0,-0.002,120.0,True
+1716199999,IL,Rock Island County,"Davenport-Moline-Rock Island, IA-IL MSA",Special,48850.0,48750.0,-0.002,120.0,True
+1707399999,IL,Henry County,"Davenport-Moline-Rock Island, IA-IL MSA",Special,48850.0,48750.0,-0.002,120.0,True
+1713199999,IL,Mercer County,"Davenport-Moline-Rock Island, IA-IL MSA",Special,48850.0,48750.0,-0.002,120.0,True
+4211999999,PA,Union County,"Union County, PA",Special,51650.0,51550.0,-0.0019,120.0,True
+5302199999,WA,Franklin County,"Kennewick-Richland, WA MSA",Special,52800.0,52700.0,-0.0019,120.0,True
+5300599999,WA,Benton County,"Kennewick-Richland, WA MSA",Special,52800.0,52700.0,-0.0019,120.0,True
+3800999999,ND,Bottineau County,"Bottineau County, ND",Special,55750.0,55650.0,-0.0018,120.0,True
+2206199999,LA,Lincoln Parish,"Lincoln Parish, LA",Special,33950.0,33900.0,-0.0015,60.0,True
+2200199999,LA,Acadia Parish,"Acadia Parish, LA HUD Metro FMR Area",Special,34600.0,34550.0,-0.0014,60.0,True
+4008599999,OK,Love County,"Love County, OK",Special,39450.0,39400.0,-0.0013,60.0,True
+1800999999,IN,Blackford County,"Blackford County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1817799999,IN,Wayne County,"Wayne County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1817599999,IN,Washington County,"Washington County, IN HUD Metro FMR Area",Special,42450.0,42400.0,-0.0012,60.0,True
+1816799999,IN,Vigo County,"Terre Haute, IN HUD Metro FMR Area",Special,42450.0,42400.0,-0.0012,60.0,True
+1816599999,IN,Vermillion County,"Terre Haute, IN HUD Metro FMR Area",Special,42450.0,42400.0,-0.0012,60.0,True
+1815599999,IN,Switzerland County,"Switzerland County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1815399999,IN,Sullivan County,"Sullivan County, IN HUD Metro FMR Area",Special,42450.0,42400.0,-0.0012,60.0,True
+1814999999,IN,Starke County,"Starke County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1814399999,IN,Scott County,"Scott County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1813599999,IN,Randolph County,"Randolph County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+2102199999,KY,Boyle County,"Boyle County, KY",Special,40400.0,40350.0,-0.0012,60.0,True
+1813199999,IN,Pulaski County,"Pulaski County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1812199999,IN,Parke County,"Parke County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1800199999,IN,Adams County,"Adams County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1811999999,IN,Owen County,"Owen County, IN HUD Metro FMR Area",Special,42450.0,42400.0,-0.0012,60.0,True
+1807999999,IN,Jennings County,"Jennings County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1807799999,IN,Jefferson County,"Jefferson County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1807599999,IN,Jay County,"Jay County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1806599999,IN,Henry County,"Henry County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1805599999,IN,Greene County,"Greene County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1805399999,IN,Grant County,"Grant County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1804999999,IN,Fulton County,"Fulton County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1804599999,IN,Fountain County,"Fountain County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1804199999,IN,Fayette County,"Fayette County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1803599999,IN,Delaware County,"Muncie, IN MSA",Special,42450.0,42400.0,-0.0012,60.0,True
+1802599999,IN,Crawford County,"Crawford County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1802199999,IN,Clay County,"Terre Haute, IN HUD Metro FMR Area",Special,42450.0,42400.0,-0.0012,60.0,True
+1801799999,IN,Cass County,"Cass County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+1809599999,IN,Madison County,"Anderson, IN HUD Metro FMR Area",Special,42450.0,42400.0,-0.0012,60.0,True
+1810399999,IN,Miami County,"Miami County, IN",Special,42450.0,42400.0,-0.0012,60.0,True
+3604199999,NY,Hamilton County,"Hamilton County, NY",Regular,47150.0,47100.0,-0.0011,60.0,True
+2116799999,KY,Mercer County,"Mercer County, KY",Special,45450.0,45400.0,-0.0011,60.0,True
+3903999999,OH,Defiance County,"Defiance County, OH",Special,47150.0,47100.0,-0.0011,60.0,True
+3903799999,OH,Darke County,"Darke County, OH",Special,43950.0,43900.0,-0.0011,60.0,True
+2712199999,MN,Pope County,"Pope County, MN",Special,52000.0,51950.0,-0.001,60.0,True
+2019599999,KS,Trego County,"Trego County, KS",Special,49750.0,49700.0,-0.001,60.0,True
+3105399999,NE,Dodge County,"Dodge County, NE",Special,48750.0,48700.0,-0.001,60.0,True
+2303156870,ME,Parsonsfield town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303180530,ME,Waterboro town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303101605,ME,Arundel town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303100730,ME,Alfred town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303100275,ME,Acton town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303167475,ME,Shapleigh town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303165725,ME,Sanford city,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303114485,ME,Cornish town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303116725,ME,Dayton town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303136535,ME,Kennebunk town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303136745,ME,Kennebunkport town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303138425,ME,Lebanon town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303181475,ME,Wells town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303139195,ME,Limerick town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303141750,ME,Lyman town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303148750,ME,Newfield town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303150325,ME,North Berwick town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303154980,ME,Ogunquit town,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303164675,ME,Saco city,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
+2303104860,ME,Biddeford city,"York County, ME (part) HUD Metro FMR Area",Special,53450.0,53400.0,-0.0009,60.0,True
